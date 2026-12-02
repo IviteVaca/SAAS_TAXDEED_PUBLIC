@@ -1,0 +1,7 @@
+*
+!taxdeed/
+!mapa_condados.csv
+!job.py
+!requirements-job.txt
+**/__pycache__
+!entrypoint.sh

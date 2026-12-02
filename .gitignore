@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.db
+*.db-*
+*.sqlite
+*.xlsx
+fichas/
+datos/
+mapa_taxdeed.html
+favoritas.json
+regrid_token.txt
+streetview_key.txt
+mapillary_token.txt
+.env

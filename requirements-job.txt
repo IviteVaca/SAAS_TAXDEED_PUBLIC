@@ -1,0 +1,9 @@
+selenium>=4.20
+undetected-chromedriver>=3.5.5
+setuptools
+requests
+beautifulsoup4
+lxml
+openpyxl
+psutil
+boto3
